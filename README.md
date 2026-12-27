@@ -29,7 +29,7 @@
 
 <!-- EDIT: stats card (stars, commits, release, last push, last commit message), auto-updated by .github/workflows/update-readme.yml -->
 <!--QUIZPUP_STATS:START-->
-<a href="https://github.com/ostadsanjoy/quizpup/commits"><img src="assets/quizpup-stats.svg?v=dd947a02" width="100%" alt="QuizPup stats"/></a>
+<a href="https://github.com/ostadsanjoy/quizpup/commits"><img src="assets/quizpup-stats.svg?v=1e886f09" width="100%" alt="QuizPup stats"/></a>
 <!--QUIZPUP_STATS:END-->
 
 <img src="assets/divider.svg" width="100%" alt=""/>
@@ -131,7 +131,7 @@ All-in-one media downloader tool.
 </div>
 
 <!--ACTIVITY:START-->
-- 🔨 [`24f2008057/docpup`](https://github.com/24f2008057/docpup): pushed new commits · _22h ago_
+- 🔨 [`24f2008057/docpup`](https://github.com/24f2008057/docpup): pushed new commits · _1d ago_
 <!--ACTIVITY:END-->
 
 <div align="center">
